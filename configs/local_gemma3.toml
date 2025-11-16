@@ -1,0 +1,8 @@
+# Self-hosted Gemma 3 served via an OpenAI-compatible endpoint (e.g. llamafile, vllm)
+[litellm]
+provider = "openai"
+model = "gemma-3-12b"   # exposed model name on your server
+api_base = "http://localhost:8000/v1"
+api_key = "changeme"    # match your local server auth
+# extra settings get passed through to litellm
+max_tokens = 1024

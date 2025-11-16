@@ -1,0 +1,7 @@
+# OpenAI-hosted GPT-5 Mini
+[litellm]
+provider = "openai"
+model = "gpt-5-mini"
+api_base = "https://api.openai.com/v1"
+api_key = "sk-your-key"
+timeout = 120

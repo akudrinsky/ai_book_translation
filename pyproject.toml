@@ -1,0 +1,17 @@
+[project]
+name = "book-translation"
+version = "0.1.0"
+description = "Translate EPUBs via litellm-compatible models"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "aiofiles>=25.1.0",
+    "beautifulsoup4>=4.14.2",
+    "click>=8.3.0",
+    "ebooklib>=0.20",
+    "litellm>=1.79.3",
+    "tqdm>=4.67.1",
+]
+
+[project.scripts]
+translate-book = "book_translation.cli:main"

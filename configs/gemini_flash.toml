@@ -1,0 +1,7 @@
+# Google Gemini 2.5 Flash via Gemini API
+[litellm]
+provider = "gemini"
+model = "gemini-2.5-flash"
+api_key = "your-google-api-key"
+# Gemini API uses its own endpoint; leave api_base unset
+# Extra Gemini options can be added here and are forwarded to litellm.
