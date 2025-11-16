@@ -61,7 +61,7 @@ Key options:
 
 - `--src-lang` / `--dest-lang` – ISO-639-1 or friendly language tokens
 - `--resume / --no-resume` – resume from the last progress snapshot (default: resume)
-- `--summarize` – summarize each paragraph before translation to speed things up
+- `--summarize` – summarize each paragraph before translation to speed up reading
 - `--litellm-provider`, `--litellm-model`, `--litellm-api-key`, `--litellm-api-base`, `--litellm-timeout` – override config/env values directly from the CLI
 
 Progress files and per-paragraph outputs are saved to `translated/<bookname>_paragraphs`. Final EPUB exports follow the `{original}_{dest_lang}.epub` naming scheme.
